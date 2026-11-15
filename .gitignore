@@ -1,0 +1,16 @@
+# Solo se sube la Práctica 1 (lista de la compra).
+# El resto del proyecto de Eclipse (Actividades, ejemplos, libros.xml, bin...) queda fuera del repositorio.
+/*
+!/.gitignore
+!/.project
+!/.classpath
+!/README.md
+!/src/
+/src/*
+!/src/module-info.java
+!/src/es/
+/src/es/*
+!/src/es/studium/
+/src/es/studium/*
+!/src/es/studium/practica1/
+!/datos/
